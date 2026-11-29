@@ -1,0 +1,38 @@
+# Operation Blooming — Unity laboratory
+
+Unity **6000.3.27f1**. Open `OperationBlooming/Assets/Scenes/Laboratory_Art.unity` explicitly; the original build-scene list has not been changed.
+
+Source project: `Pazzlles/-Operation-Blooming-`, branch `unity-laboratory-assets`, commit `fc7199b4a8ac251477888a0ac09904028001e73e`. Models: `lisovaarzu/Blender-model`, `approved-models`, commit `ec68425a71d1d8dac0990d392ad2a322eb644280`. The owner explicitly permitted publishing the scene and required resources in this personal repository.
+
+## Transfer into your existing team project
+
+Copy these paths, **including every `.meta`**, into the matching paths beneath `OperationBlooming`:
+
+- `Assets/Scenes/Laboratory_Art.unity` and its existing `.meta`.
+- `Assets/OperationBloomingArt/` and `Assets/OperationBloomingArt.meta`.
+
+The rest is the original project snapshot for opening this branch independently. No original assets were deleted. All scripts, packages, ProjectSettings, `Laboratory.unity`, XR and BasicFlask prefabs, sound files and audio settings are unchanged. Room and old-book FBX copies use scene-specific URP import/material mappings so the original scene stays untouched; their geometry bytes are identical to the originals.
+
+## Scene contents
+
+The approved furniture, pot and lotus use the latest full Blender scene placement and dimensions. Both worktops remain at 1.10 m; the aisle is 2 m. The pot/lotus stands on the floor to the right. The room uses the artist's original mesh and textures, resized together to a 10 × 8.7 m floor and approximately 3.6 m wall height. No architecture has been added.
+
+The microscope is behind the old book. All six decorative flasks remain together on the front-table shelf. Four separate notes retain their original hint image and UVs. The additional supplied five-tube rack stays one composition on the main table. The repeated six-flask source was excluded. The middle of the main worktop stays free for the future 0.56 m mixing vessel.
+
+Three original BasicFlask prefab instances are retained with their component/child structure, references, liquid overrides and 0.2 root scale; only root positions changed. Static mesh colliders are generated for the two furniture imports and room. Cyan and red emission materials are separate; a local low-cost Bloom profile and fill light are included. Lotus vertex paint and petal gradients are baked to standard textures without modifying the source Blender files.
+
+The auxiliary blue 100 × 100 m teleport plane's renderer is disabled and its collision/teleport surface is reduced to an inset room-sized area. This removes that extra blue surface, a possible cause of the reported floor artifacts. The scene-level simulator mouse-scroll input is disabled; the original simulator prefab remains unchanged. XR starting position faces the main table, with a 1.65 m device-origin eye offset.
+
+## Verification and remaining checks
+
+**Unity Editor was unavailable in this environment. This scene has NOT been opened, compiled or tested in Unity, Play Mode or a headset.** Static checks passed: new YAML and material GUID links, scene-prefab override targets, preservation of protected source files and three interactive flask instances. All 11 newly exported model FBXs were reimported in Blender; triangle counts match and boundary errors are below 0.1 mm. This does not replace Unity import or gameplay validation.
+
+In Unity 6000.3.27f1, allow package/model import, then check:
+
+1. Console compilation, Missing Scripts/meshes/materials and lost references.
+2. FBX orientation, worktop height, glass sorting/transparency, note image, HDR emission/Bloom and room lighting.
+3. Flask support/collisions, liquid simulation and grab/release interactions in Play Mode.
+4. Player eye height in simulator AND headset, orientation, teleportation and collision with room/furniture.
+5. CPU/GPU frame time and memory on the target VR headset. Source detail was retained (about 735k triangles in the newly exported models); realtime VR performance has not been measured.
+
+Programmer follow-up: XR Interaction Simulator 3.5.1 writes tracked-device poses directly (`ProcessPoseInput`); its FPS movement can bypass CharacterController collision. Disabling mouse-scroll input fixes that input path only. Full simulator confinement needs a programmer-approved change or suitable simulator/locomotion setup; no global VR code was changed here. The floor artifact cause and its removal also need visual confirmation in Unity.
