@@ -106,12 +106,12 @@ Material:
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 1.0
-    - _Metallic: 0.93
+    - _Metallic: 0.87
     - _OcclusionStrength: 1
     - _Parallax: 0.005
     - _QueueOffset: 0
     - _ReceiveShadows: 1
-    - _Smoothness: 0.77
+    - _Smoothness: 0.79
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _SrcBlend: 1.0
@@ -121,16 +121,12 @@ Material:
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1.0
     m_Colors:
-    - _BaseColor:
-        r: 0.455
-        g: 0.525
-        b: 0.615
+    - _BaseColor: &id001
+        r: 0.55
+        g: 0.617
+        b: 0.695
         a: 1.0
-    - _Color:
-        r: 0.455
-        g: 0.525
-        b: 0.615
-        a: 1.0
+    - _Color: *id001
     - _EmissionColor:
         r: 0.0
         g: 0.0

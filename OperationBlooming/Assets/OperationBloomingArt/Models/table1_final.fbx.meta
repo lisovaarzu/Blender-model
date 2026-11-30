@@ -47,54 +47,6 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: UB_M005
-    second:
-      fileID: 2100000
-      guid: 874b7e6b172b5fb9af1aa54f30b99afc
-      type: 2
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: UB_M006
-    second:
-      fileID: 2100000
-      guid: 9000c421778558a1bdbb62acaf54fe3d
-      type: 2
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: UB_M007
-    second:
-      fileID: 2100000
-      guid: a3ed391101a157f2ba16c7e4004a0a9c
-      type: 2
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: UB_M008
-    second:
-      fileID: 2100000
-      guid: bfc1255ea29c5582a40598d917040843
-      type: 2
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: UB_M009
-    second:
-      fileID: 2100000
-      guid: 7a7bce7db1c25d7fbf4e0a7ec2e940a2
-      type: 2
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: UB_M010
-    second:
-      fileID: 2100000
-      guid: 25fdd306895b57c2bc660c07c9153e47
-      type: 2
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
       name: UB_M011
     second:
       fileID: 2100000
