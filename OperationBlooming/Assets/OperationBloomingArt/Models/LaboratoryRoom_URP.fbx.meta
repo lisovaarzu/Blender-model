@@ -10,7 +10,7 @@ ModelImporter:
       name: Material
     second:
       fileID: 2100000
-      guid: e39e1df94c3a0a0428b2ee8a40a50662
+      guid: 8a9eac00bf5f558f850864892b1bf8ba
       type: 2
   - first:
       type: UnityEngine:Material
@@ -34,7 +34,7 @@ ModelImporter:
       name: Material.003
     second:
       fileID: 2100000
-      guid: 66156150029a32b4fb425ed44f80d5e2
+      guid: 07ad112813125fd3ba12e2b10a553707
       type: 2
   - first:
       type: UnityEngine:Material
@@ -90,7 +90,7 @@ ModelImporter:
       name: Material.016
     second:
       fileID: 2100000
-      guid: 58110558c9bb6c44a8e9b329e6244057
+      guid: 4a314eb0991958e29955fca0ee78a043
       type: 2
   - first:
       type: UnityEngine:Material

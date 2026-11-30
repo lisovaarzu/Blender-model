@@ -15,29 +15,58 @@ RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
   m_Fog: 0
-  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogColor:
+    r: 0.5
+    g: 0.5
+    b: 0.5
+    a: 1
   m_FogMode: 3
   m_FogDensity: 0.01
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
-  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
-  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientSkyColor:
+    r: 0.41
+    g: 0.48
+    b: 0.56
+    a: 1
+  m_AmbientEquatorColor:
+    r: 0.32
+    g: 0.37
+    b: 0.44
+    a: 1
+  m_AmbientGroundColor:
+    r: 0.24
+    g: 0.28
+    b: 0.32
+    a: 1
   m_AmbientIntensity: 1
-  m_AmbientMode: 0
-  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_AmbientMode: 1
+  m_SubtractiveShadowColor:
+    r: 0.42
+    g: 0.478
+    b: 0.627
+    a: 1
+  m_SkyboxMaterial:
+    fileID: 10304
+    guid: 0000000000000000f000000000000000
+    type: 0
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
-  m_HaloTexture: {fileID: 0}
-  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_HaloTexture:
+    fileID: 0
+  m_SpotCookie:
+    fileID: 10001
+    guid: 0000000000000000e000000000000000
+    type: 0
   m_DefaultReflectionMode: 0
   m_DefaultReflectionResolution: 128
   m_ReflectionBounces: 1
   m_ReflectionIntensity: 1
-  m_CustomReflection: {fileID: 0}
-  m_Sun: {fileID: 0}
+  m_CustomReflection:
+    fileID: 0
+  m_Sun:
+    fileID: 0
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -260,7 +289,7 @@ PrefabInstance:
         guid: e76e817e32b052bbb7f0517fe391942c
         type: 3
       propertyPath: m_LocalPosition.x
-      value: '-0.10022612895722272'
+      value: '-0.108244219274'
       objectReference:
         fileID: 0
     - target:
@@ -276,7 +305,7 @@ PrefabInstance:
         guid: e76e817e32b052bbb7f0517fe391942c
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '-0.9269869298588307'
+      value: '-1.14047406114'
       objectReference:
         fileID: 0
     - target:
@@ -348,7 +377,7 @@ PrefabInstance:
         guid: e76e817e32b052bbb7f0517fe391942c
         type: 3
       propertyPath: m_LocalScale.x
-      value: '0.7615012302600471'
+      value: '0.822421328681'
       objectReference:
         fileID: 0
     - target:
@@ -364,7 +393,7 @@ PrefabInstance:
         guid: e76e817e32b052bbb7f0517fe391942c
         type: 3
       propertyPath: m_LocalScale.z
-      value: '0.5648852444233455'
+      value: '0.673966533002'
       objectReference:
         fileID: 0
     m_RemovedComponents: []
@@ -660,7 +689,7 @@ PrefabInstance:
         guid: 674fc713bcfa56c79315a802eb78fad8
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '1.9785472989082336'
+      value: '2.27854729891'
       objectReference:
         fileID: 0
     - target:
@@ -801,7 +830,7 @@ Light:
     g: 0.97
     b: 1.0
     a: 1.0
-  m_Intensity: 8.0
+  m_Intensity: 10
   m_Range: 9.0
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -1028,11 +1057,11 @@ Transform:
   m_LocalPosition:
     x: 0.0
     y: 0.0
-    z: -0.65
+    z: -0.81
   m_LocalScale:
-    x: 0.96
+    x: 1.04
     y: 1.0
-    z: 0.83
+    z: 0.998
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father:
@@ -1178,7 +1207,7 @@ PrefabInstance:
         guid: c4f3a8fa276997c4b9927abb2ad07077
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '1.75'
+      value: '2.05'
       objectReference:
         fileID: 0
     - target:
@@ -1510,7 +1539,7 @@ PrefabInstance:
         guid: c4f3a8fa276997c4b9927abb2ad07077
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '1.75'
+      value: '2.05'
       objectReference:
         fileID: 0
     - target:
@@ -1881,7 +1910,7 @@ PrefabInstance:
         guid: c4f3a8fa276997c4b9927abb2ad07077
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '1.75'
+      value: '2.05'
       objectReference:
         fileID: 0
     - target:
@@ -1964,7 +1993,15 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent:
       fileID: 0
-    m_Modifications: []
+    m_Modifications:
+    - target:
+        fileID: -8679921383154817045
+        guid: 38f908d1857c5f9892076bab59d3ab99
+        type: 3
+      propertyPath: m_LocalPosition.z
+      value: '0.3'
+      objectReference:
+        fileID: 0
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1981,7 +2018,23 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent:
       fileID: 0
-    m_Modifications: []
+    m_Modifications:
+    - target:
+        fileID: -8679921383154817045
+        guid: 4190abe7023b56d38dd801ef2ecd1c2e
+        type: 3
+      propertyPath: m_LocalPosition.x
+      value: '0.65'
+      objectReference:
+        fileID: 0
+    - target:
+        fileID: -8679921383154817045
+        guid: 4190abe7023b56d38dd801ef2ecd1c2e
+        type: 3
+      propertyPath: m_LocalPosition.z
+      value: '-0.1'
+      objectReference:
+        fileID: 0
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1998,7 +2051,23 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent:
       fileID: 0
-    m_Modifications: []
+    m_Modifications:
+    - target:
+        fileID: -8679921383154817045
+        guid: a369484b52b454c5b0c8b4d136983bd1
+        type: 3
+      propertyPath: m_LocalPosition.x
+      value: '-0.05'
+      objectReference:
+        fileID: 0
+    - target:
+        fileID: -8679921383154817045
+        guid: a369484b52b454c5b0c8b4d136983bd1
+        type: 3
+      propertyPath: m_LocalPosition.z
+      value: '0.75'
+      objectReference:
+        fileID: 0
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2015,7 +2084,23 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent:
       fileID: 0
-    m_Modifications: []
+    m_Modifications:
+    - target:
+        fileID: -8679921383154817045
+        guid: a739f25519f3525696c2ea748c340b37
+        type: 3
+      propertyPath: m_LocalPosition.x
+      value: '-0.05'
+      objectReference:
+        fileID: 0
+    - target:
+        fileID: -8679921383154817045
+        guid: a739f25519f3525696c2ea748c340b37
+        type: 3
+      propertyPath: m_LocalPosition.z
+      value: '0.75'
+      objectReference:
+        fileID: 0
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2032,7 +2117,15 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent:
       fileID: 0
-    m_Modifications: []
+    m_Modifications:
+    - target:
+        fileID: -8679921383154817045
+        guid: bd6a499419a15b2ea8b6e2f2f8b1b7b5
+        type: 3
+      propertyPath: m_LocalPosition.z
+      value: '0.3'
+      objectReference:
+        fileID: 0
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2049,7 +2142,23 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent:
       fileID: 0
-    m_Modifications: []
+    m_Modifications:
+    - target:
+        fileID: -8679921383154817045
+        guid: 5f855b8fad3751a7ad80475955c39ae9
+        type: 3
+      propertyPath: m_LocalPosition.x
+      value: '0.65'
+      objectReference:
+        fileID: 0
+    - target:
+        fileID: -8679921383154817045
+        guid: 5f855b8fad3751a7ad80475955c39ae9
+        type: 3
+      propertyPath: m_LocalPosition.z
+      value: '-0.1'
+      objectReference:
+        fileID: 0
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2066,7 +2175,15 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent:
       fileID: 0
-    m_Modifications: []
+    m_Modifications:
+    - target:
+        fileID: -8679921383154817045
+        guid: 01d2374332455626b58cd60c02ab4521
+        type: 3
+      propertyPath: m_LocalPosition.z
+      value: '0.3'
+      objectReference:
+        fileID: 0
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2083,7 +2200,23 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent:
       fileID: 0
-    m_Modifications: []
+    m_Modifications:
+    - target:
+        fileID: -8679921383154817045
+        guid: a0ebb60a6cae542f88a8283ca11c88b7
+        type: 3
+      propertyPath: m_LocalPosition.x
+      value: '0.65'
+      objectReference:
+        fileID: 0
+    - target:
+        fileID: -8679921383154817045
+        guid: a0ebb60a6cae542f88a8283ca11c88b7
+        type: 3
+      propertyPath: m_LocalPosition.z
+      value: '-0.1'
+      objectReference:
+        fileID: 0
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2100,7 +2233,15 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent:
       fileID: 0
-    m_Modifications: []
+    m_Modifications:
+    - target:
+        fileID: -8679921383154817045
+        guid: 541a0a885c4d59b3bdc1a191164276a0
+        type: 3
+      propertyPath: m_LocalPosition.z
+      value: '0.3'
+      objectReference:
+        fileID: 0
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2117,7 +2258,15 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent:
       fileID: 0
-    m_Modifications: []
+    m_Modifications:
+    - target:
+        fileID: -8679921383154817045
+        guid: 3f15a2424b425e409715bb42f5948f92
+        type: 3
+      propertyPath: m_LocalPosition.z
+      value: '0.3'
+      objectReference:
+        fileID: 0
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2134,7 +2283,15 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent:
       fileID: 0
-    m_Modifications: []
+    m_Modifications:
+    - target:
+        fileID: -8679921383154817045
+        guid: 5d5055e480a856aea58c782a6faa328c
+        type: 3
+      propertyPath: m_LocalPosition.z
+      value: '0.3'
+      objectReference:
+        fileID: 0
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2301,7 +2458,7 @@ Light:
     g: 0.97
     b: 1.0
     a: 1.0
-  m_Intensity: 6.0
+  m_Intensity: 7.5
   m_Range: 7.0
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -2365,6 +2522,47 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!1001 &700000000000000021
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent:
+      fileID: 0
+    m_Modifications:
+    - target:
+        fileID: -8679921383154817045
+        guid: 1a9b6fa375bc5f5a97849dc7d63002e8
+        type: 3
+      propertyPath: m_LocalPosition.x
+      value: '1.42000'
+      objectReference:
+        fileID: 0
+    - target:
+        fileID: -8679921383154817045
+        guid: 1a9b6fa375bc5f5a97849dc7d63002e8
+        type: 3
+      propertyPath: m_LocalPosition.y
+      value: '1.10040'
+      objectReference:
+        fileID: 0
+    - target:
+        fileID: -8679921383154817045
+        guid: 1a9b6fa375bc5f5a97849dc7d63002e8
+        type: 3
+      propertyPath: m_LocalPosition.z
+      value: '-1.75000'
+      objectReference:
+        fileID: 0
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab:
+    fileID: 100100000
+    guid: 1a9b6fa375bc5f5a97849dc7d63002e8
+    type: 3
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -2395,3 +2593,4 @@ SceneRoots:
   - fileID: 700000000000000010
   - fileID: 700000000000000101
   - fileID: 700000000000000111
+  - fileID: 700000000000000021
