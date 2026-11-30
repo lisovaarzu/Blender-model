@@ -15,9 +15,9 @@ The rest is the original project snapshot for opening this branch independently.
 
 ## Scene contents
 
-Both worktops remain at 1.10 m. The latest layout leaves 2.40 m between the tables and 3.37 m between the front table and the front wall. The pot and lotus stand on the floor to the right of the back work area. The room uses the artist's original mesh, with a 10.8 × 10.38 m floor and 3.6 m wall height. The art scene uses brighter variants of the original wall, floor and ceiling base-color maps. The side aisles reserve space for future windows.
+Both worktops remain at 1.10 m. The latest layout leaves 3.02 m between the tables and 2.43 m between the front table and the front wall. The pot and lotus stand on the floor to the right of the back work area. The room uses the artist's original mesh, with a 10.8 × 10.38 m floor and 3.6 m wall height. The art scene uses brighter variants of the original wall, floor and ceiling base-color maps. The side aisles reserve space for future windows.
 
-The microscope is behind the old book. All six decorative flasks remain together on the front-table shelf. Four separate notes retain their original hint image and UVs. The additional supplied five-tube rack stays one composition on the main table. The square flask from the team's `basicflask2.blend` stands on the right part of the front worktop. Its glass and liquid are decorative materials assigned to the original model parts. The middle of the main worktop stays free for the future 0.56 m mixing vessel.
+The microscope is behind the old book. All six decorative flasks remain together on the front-table shelf. Four separate notes retain their original hint image and UVs. The additional supplied five-tube rack stays one composition on the main table. Four flasks from the team’s `колбы 2/колбы.blend` form a row on the front worktop, with the right side free for future equipment. The square flask from the team's `basicflask2.blend` stands on the right part of the front worktop. Its glass and liquid are decorative materials assigned to the original model parts. The middle of the main worktop stays free for the future 0.56 m mixing vessel.
 
 Three original BasicFlask prefab instances are retained with their component/child structure, references, liquid overrides and 0.2 root scale; only root positions changed, including the 0.30 m move with the main table in the revised layout. Static mesh colliders are generated for the two furniture imports and room. Cyan and red emission materials are separate; a local low-cost Bloom profile and fill light are included. Lotus vertex paint and petal gradients are baked to standard textures without modifying the source Blender files.
 
@@ -25,7 +25,7 @@ The auxiliary blue 100 × 100 m teleport plane's renderer is disabled and its co
 
 ## Verification and remaining checks
 
-**Unity Editor was unavailable in this environment. This scene has NOT been opened, compiled or tested in Unity, Play Mode or a headset.** Static checks passed: new YAML and material GUID links, scene-prefab override targets, preservation of protected source files and three interactive flask instances. The original 11 exported model FBXs were reimported in Blender. Their triangle counts match and boundary errors are below 0.1 mm. The new square-flask FBX was reimported and checked against the front worktop. This does not replace Unity import or gameplay validation.
+**Unity Editor was unavailable in this environment. This scene has NOT been opened, compiled or tested in Unity, Play Mode or a headset.** Static checks passed: new YAML and material GUID links, scene-prefab override targets, preservation of protected source files and three interactive flask instances. The original 11 exported model FBXs were reimported in Blender. Their triangle counts match and boundary errors are below 0.1 mm. The square-flask and four-flask-set FBXs were reimported and checked against the front worktop. This does not replace Unity import or gameplay validation.
 
 In Unity 6000.3.27f1, allow package/model import, then check:
 
