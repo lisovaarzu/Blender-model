@@ -39,7 +39,7 @@ RenderSettings:
     g: 0.28
     b: 0.32
     a: 1
-  m_AmbientIntensity: 1
+  m_AmbientIntensity: 0.8
   m_AmbientMode: 1
   m_SubtractiveShadowColor:
     r: 0.42
@@ -59,12 +59,14 @@ RenderSettings:
     fileID: 10001
     guid: 0000000000000000e000000000000000
     type: 0
-  m_DefaultReflectionMode: 0
+  m_DefaultReflectionMode: 1
   m_DefaultReflectionResolution: 128
   m_ReflectionBounces: 1
-  m_ReflectionIntensity: 1
+  m_ReflectionIntensity: 0.85
   m_CustomReflection:
-    fileID: 0
+    fileID: 8900000
+    guid: 135277e65c7d5dbfa4e8019192dd6ce8
+    type: 3
   m_Sun:
     fileID: 0
   m_UseRadianceAmbientProbe: 0
@@ -169,19 +171,29 @@ GameObject:
 --- !u!108 &299639868
 Light:
   m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 299639867}
+  m_CorrespondingSourceObject:
+    fileID: 0
+  m_PrefabInstance:
+    fileID: 0
+  m_PrefabAsset:
+    fileID: 0
+  m_GameObject:
+    fileID: 299639867
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 1
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 1
+  m_Color:
+    r: 1
+    g: 1
+    b: 1
+    a: 1
+  m_Intensity: 0.82
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
-  m_CookieSize2D: {x: 10, y: 10}
+  m_CookieSize2D:
+    x: 10
+    y: 10
   m_Shadows:
     m_Type: 2
     m_Resolution: -1
@@ -208,9 +220,11 @@ Light:
       e32: 0
       e33: 1
     m_UseCullingMatrixOverride: 0
-  m_Cookie: {fileID: 0}
+  m_Cookie:
+    fileID: 0
   m_DrawHalo: 0
-  m_Flare: {fileID: 0}
+  m_Flare:
+    fileID: 0
   m_RenderMode: 0
   m_CullingMask:
     serializedVersion: 2
@@ -218,11 +232,17 @@ Light:
   m_RenderingLayerMask: 1
   m_Lightmapping: 4
   m_LightShadowCasterMode: 0
-  m_AreaSize: {x: 1, y: 1}
+  m_AreaSize:
+    x: 1
+    y: 1
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_BoundingSphereOverride:
+    x: 0
+    y: 0
+    z: 0
+    w: 0
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
@@ -689,7 +709,7 @@ PrefabInstance:
         guid: 674fc713bcfa56c79315a802eb78fad8
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '1.95854729891'
+      value: '1.72854729891'
       objectReference:
         fileID: 0
     - target:
@@ -767,18 +787,25 @@ PrefabInstance:
 --- !u!1 &988363873
 GameObject:
   m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
+  m_CorrespondingSourceObject:
+    fileID: 0
+  m_PrefabInstance:
+    fileID: 0
+  m_PrefabAsset:
+    fileID: 0
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 988363876}
-  - component: {fileID: 988363875}
-  - component: {fileID: 988363874}
+  - component:
+      fileID: 988363876
+  - component:
+      fileID: 988363875
+  - component:
+      fileID: 988363874
   m_Layer: 0
-  m_Name: Point Light
+  m_Name: Main table cyan floor wash
   m_TagString: Untagged
-  m_Icon: {fileID: 0}
+  m_Icon:
+    fileID: 0
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -826,12 +853,12 @@ Light:
   serializedVersion: 12
   m_Type: 2
   m_Color:
-    r: 0.92
-    g: 0.97
+    r: 0.014
+    g: 0.66
     b: 1.0
-    a: 1.0
-  m_Intensity: 10
-  m_Range: 9.0
+    a: 1
+  m_Intensity: 1.8
+  m_Range: 1.8
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D:
@@ -912,9 +939,9 @@ Transform:
     z: 0
     w: 1
   m_LocalPosition:
-    x: 0.0
-    y: 2.85
-    z: 1.2
+    x: -0.95
+    y: 0.23
+    z: 1.15
   m_LocalScale:
     x: 1
     y: 1
@@ -1207,7 +1234,7 @@ PrefabInstance:
         guid: c4f3a8fa276997c4b9927abb2ad07077
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '1.73'
+      value: '1.5'
       objectReference:
         fileID: 0
     - target:
@@ -1539,7 +1566,7 @@ PrefabInstance:
         guid: c4f3a8fa276997c4b9927abb2ad07077
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '1.73'
+      value: '1.5'
       objectReference:
         fileID: 0
     - target:
@@ -1910,7 +1937,7 @@ PrefabInstance:
         guid: c4f3a8fa276997c4b9927abb2ad07077
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '1.73'
+      value: '1.5'
       objectReference:
         fileID: 0
     - target:
@@ -1999,7 +2026,7 @@ PrefabInstance:
         guid: 38f908d1857c5f9892076bab59d3ab99
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '-0.02'
+      value: '-0.25'
       objectReference:
         fileID: 0
     m_RemovedComponents: []
@@ -2032,7 +2059,7 @@ PrefabInstance:
         guid: 4190abe7023b56d38dd801ef2ecd1c2e
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '-1.04'
+      value: '-1.61'
       objectReference:
         fileID: 0
     m_RemovedComponents: []
@@ -2123,7 +2150,7 @@ PrefabInstance:
         guid: bd6a499419a15b2ea8b6e2f2f8b1b7b5
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '-0.02'
+      value: '-0.25'
       objectReference:
         fileID: 0
     m_RemovedComponents: []
@@ -2156,7 +2183,7 @@ PrefabInstance:
         guid: 5f855b8fad3751a7ad80475955c39ae9
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '-1.04'
+      value: '-1.61'
       objectReference:
         fileID: 0
     m_RemovedComponents: []
@@ -2181,7 +2208,7 @@ PrefabInstance:
         guid: 01d2374332455626b58cd60c02ab4521
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '-0.02'
+      value: '-0.25'
       objectReference:
         fileID: 0
     m_RemovedComponents: []
@@ -2214,7 +2241,7 @@ PrefabInstance:
         guid: a0ebb60a6cae542f88a8283ca11c88b7
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '-1.04'
+      value: '-1.61'
       objectReference:
         fileID: 0
     m_RemovedComponents: []
@@ -2239,7 +2266,7 @@ PrefabInstance:
         guid: 541a0a885c4d59b3bdc1a191164276a0
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '-0.02'
+      value: '-0.25'
       objectReference:
         fileID: 0
     m_RemovedComponents: []
@@ -2264,7 +2291,7 @@ PrefabInstance:
         guid: 3f15a2424b425e409715bb42f5948f92
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '-0.02'
+      value: '-0.25'
       objectReference:
         fileID: 0
     m_RemovedComponents: []
@@ -2289,7 +2316,7 @@ PrefabInstance:
         guid: 5d5055e480a856aea58c782a6faa328c
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '-0.02'
+      value: '-0.25'
       objectReference:
         fileID: 0
     m_RemovedComponents: []
@@ -2399,7 +2426,7 @@ GameObject:
   - component:
       fileID: 700000000000000112
   m_Layer: 0
-  m_Name: Front Work Fill
+  m_Name: Front table cyan floor wash
   m_TagString: Untagged
   m_Icon:
     fileID: 0
@@ -2424,9 +2451,9 @@ Transform:
     z: 0
     w: 1
   m_LocalPosition:
-    x: -0.8
-    y: 2.85
-    z: -1.8
+    x: 0.0
+    y: 0.18
+    z: -3.85
   m_LocalScale:
     x: 1
     y: 1
@@ -2454,12 +2481,12 @@ Light:
   serializedVersion: 12
   m_Type: 2
   m_Color:
-    r: 0.92
-    g: 0.97
+    r: 0.01
+    g: 0.63
     b: 1.0
-    a: 1.0
-  m_Intensity: 7.5
-  m_Range: 7.0
+    a: 1
+  m_Intensity: 1.65
+  m_Range: 1.85
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D:
@@ -2536,7 +2563,7 @@ PrefabInstance:
         guid: 1a9b6fa375bc5f5a97849dc7d63002e8
         type: 3
       propertyPath: m_LocalPosition.x
-      value: '1.42000'
+      value: '0.54'
       objectReference:
         fileID: 0
     - target:
@@ -2552,7 +2579,7 @@ PrefabInstance:
         guid: 1a9b6fa375bc5f5a97849dc7d63002e8
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '-2.69'
+      value: '-3.69'
       objectReference:
         fileID: 0
     m_RemovedComponents: []
@@ -2593,7 +2620,7 @@ PrefabInstance:
         guid: 0b3ee350bc7757beb509a4a912d821cf
         type: 3
       propertyPath: m_LocalPosition.z
-      value: '-3.12000'
+      value: '-3.69'
       objectReference:
         fileID: 0
     m_RemovedComponents: []
@@ -2604,6 +2631,145 @@ PrefabInstance:
     fileID: 100100000
     guid: 0b3ee350bc7757beb509a4a912d821cf
     type: 3
+--- !u!1 &700000000000000130
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject:
+    fileID: 0
+  m_PrefabInstance:
+    fileID: 0
+  m_PrefabAsset:
+    fileID: 0
+  serializedVersion: 6
+  m_Component:
+  - component:
+      fileID: 700000000000000131
+  - component:
+      fileID: 700000000000000132
+  m_Layer: 0
+  m_Name: Main table red floor wash
+  m_TagString: Untagged
+  m_Icon:
+    fileID: 0
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &700000000000000131
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject:
+    fileID: 0
+  m_PrefabInstance:
+    fileID: 0
+  m_PrefabAsset:
+    fileID: 0
+  m_GameObject:
+    fileID: 700000000000000130
+  serializedVersion: 2
+  m_LocalRotation:
+    x: 0
+    y: 0
+    z: 0
+    w: 1
+  m_LocalPosition:
+    x: 0.88
+    y: 0.33
+    z: 1.03
+  m_LocalScale:
+    x: 1
+    y: 1
+    z: 1
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father:
+    fileID: 0
+  m_LocalEulerAnglesHint:
+    x: 0
+    y: 0
+    z: 0
+--- !u!108 &700000000000000132
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject:
+    fileID: 0
+  m_PrefabInstance:
+    fileID: 0
+  m_PrefabAsset:
+    fileID: 0
+  m_GameObject:
+    fileID: 700000000000000130
+  m_Enabled: 1
+  serializedVersion: 12
+  m_Type: 2
+  m_Color:
+    r: 1.0
+    g: 0.012
+    b: 0.034
+    a: 1
+  m_Intensity: 1.5
+  m_Range: 1.75
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D:
+    x: 0.5
+    y: 0.5
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie:
+    fileID: 0
+  m_DrawHalo: 0
+  m_Flare:
+    fileID: 0
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize:
+    x: 1
+    y: 1
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride:
+    x: 0
+    y: 0
+    z: 0
+    w: 0
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShadowRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -2636,3 +2802,4 @@ SceneRoots:
   - fileID: 700000000000000111
   - fileID: 700000000000000021
   - fileID: 700000000000000022
+  - fileID: 700000000000000131

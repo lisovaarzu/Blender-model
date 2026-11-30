@@ -19,6 +19,7 @@ Material:
     fileID: 0
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
+  - _ALPHAPREMULTIPLY_ON
   - _SURFACE_TYPE_TRANSPARENT
   m_InvalidKeywords: []
   m_LightmapFlags: 2
@@ -29,6 +30,8 @@ Material:
     RenderType: Transparent
   disabledShaderPasses:
   - MOTIONVECTORS
+  - DepthOnly
+  - SHADOWCASTER
   m_LockedProperties: null
   m_SavedProperties:
     serializedVersion: 3
@@ -103,7 +106,7 @@ Material:
     - _DetailNormalMapScale: 1
     - _DstBlend: 10.0
     - _DstBlendAlpha: 10.0
-    - _EnvironmentReflections: 1
+    - _EnvironmentReflections: 1.0
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 1.0
@@ -112,26 +115,22 @@ Material:
     - _Parallax: 0.005
     - _QueueOffset: 0
     - _ReceiveShadows: 1
-    - _Smoothness: 0.974999999627471
+    - _Smoothness: 0.96
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
-    - _SrcBlend: 5.0
+    - _SrcBlend: 1.0
     - _SrcBlendAlpha: 1.0
     - _Surface: 1.0
     - _WorkflowMode: 1
     - _XRMotionVectorsPass: 1
     - _ZWrite: 0.0
     m_Colors:
-    - _BaseColor:
-        r: 0.9098039118112334
-        g: 0.980392145089071
-        b: 0.9999999999999999
-        a: 0.17
-    - _Color:
-        r: 0.9098039118112334
-        g: 0.980392145089071
-        b: 0.9999999999999999
-        a: 0.17
+    - _BaseColor: &id001
+        r: 0.91
+        g: 0.966
+        b: 0.989
+        a: 0.065
+    - _Color: *id001
     - _EmissionColor:
         r: 0.0
         g: 0.0

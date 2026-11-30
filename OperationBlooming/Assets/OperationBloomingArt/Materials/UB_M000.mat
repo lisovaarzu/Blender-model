@@ -102,16 +102,16 @@ Material:
     - _DetailNormalMapScale: 1
     - _DstBlend: 0.0
     - _DstBlendAlpha: 0.0
-    - _EnvironmentReflections: 1
+    - _EnvironmentReflections: 1.0
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 1.0
-    - _Metallic: 0.7200000286102295
+    - _Metallic: 0.87
     - _OcclusionStrength: 1
     - _Parallax: 0.005
     - _QueueOffset: 0
     - _ReceiveShadows: 1
-    - _Smoothness: 0.7100000083446503
+    - _Smoothness: 0.73
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _SrcBlend: 1.0
@@ -122,14 +122,14 @@ Material:
     - _ZWrite: 1.0
     m_Colors:
     - _BaseColor:
-        r: 0.788235302081043
-        g: 0.8392156832360868
-        b: 0.8745097940162357
+        r: 0.69
+        g: 0.755
+        b: 0.815
         a: 1.0
     - _Color:
-        r: 0.788235302081043
-        g: 0.8392156832360868
-        b: 0.8745097940162357
+        r: 0.69
+        g: 0.755
+        b: 0.815
         a: 1.0
     - _EmissionColor:
         r: 0.0

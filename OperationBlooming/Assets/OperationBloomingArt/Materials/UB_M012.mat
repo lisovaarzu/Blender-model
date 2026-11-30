@@ -20,6 +20,8 @@ Material:
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
   - _EMISSION
+  - _ENVIRONMENTREFLECTIONS_OFF
+  - _SPECULARHIGHLIGHTS_OFF
   m_InvalidKeywords: []
   m_LightmapFlags: 2
   m_EnableInstancingVariants: 1
@@ -103,7 +105,7 @@ Material:
     - _DetailNormalMapScale: 1
     - _DstBlend: 0.0
     - _DstBlendAlpha: 0.0
-    - _EnvironmentReflections: 1
+    - _EnvironmentReflections: 0.0
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 1.0
@@ -112,9 +114,9 @@ Material:
     - _Parallax: 0.005
     - _QueueOffset: 0
     - _ReceiveShadows: 1
-    - _Smoothness: 0.75
+    - _Smoothness: 0.34
     - _SmoothnessTextureChannel: 0
-    - _SpecularHighlights: 1
+    - _SpecularHighlights: 0.0
     - _SrcBlend: 1.0
     - _SrcBlendAlpha: 1.0
     - _Surface: 0.0
@@ -133,9 +135,9 @@ Material:
         b: 0.0
         a: 1.0
     - _EmissionColor:
-        r: 0.0
-        g: 16.652921676635742
-        b: 24.0
+        r: 0.004
+        g: 2.34
+        b: 3.9
         a: 1.0
     - _SpecColor:
         r: 0.2
