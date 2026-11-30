@@ -25,21 +25,21 @@ RenderSettings:
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
   m_AmbientSkyColor:
-    r: 0.41
-    g: 0.48
-    b: 0.56
+    r: 0.44485
+    g: 0.5208
+    b: 0.6076
     a: 1
   m_AmbientEquatorColor:
-    r: 0.32
-    g: 0.37
-    b: 0.44
+    r: 0.3472
+    g: 0.40145
+    b: 0.4774
     a: 1
   m_AmbientGroundColor:
-    r: 0.24
-    g: 0.28
-    b: 0.32
+    r: 0.2604
+    g: 0.3038
+    b: 0.3472
     a: 1
-  m_AmbientIntensity: 0.8
+  m_AmbientIntensity: 0.88
   m_AmbientMode: 1
   m_SubtractiveShadowColor:
     r: 0.42
@@ -187,7 +187,7 @@ Light:
     g: 1
     b: 1
     a: 1
-  m_Intensity: 0.82
+  m_Intensity: 0.94
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -857,7 +857,7 @@ Light:
     g: 0.66
     b: 1.0
     a: 1
-  m_Intensity: 1.8
+  m_Intensity: 2.02
   m_Range: 1.8
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -2485,7 +2485,7 @@ Light:
     g: 0.63
     b: 1.0
     a: 1
-  m_Intensity: 1.65
+  m_Intensity: 1.85
   m_Range: 1.85
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -2706,7 +2706,7 @@ Light:
     g: 0.012
     b: 0.034
     a: 1
-  m_Intensity: 1.5
+  m_Intensity: 1.69
   m_Range: 1.75
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208

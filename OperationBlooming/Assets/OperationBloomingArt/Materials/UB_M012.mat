@@ -135,9 +135,9 @@ Material:
         b: 0.0
         a: 1.0
     - _EmissionColor:
-        r: 0.004
-        g: 2.34
-        b: 3.9
+        r: 0.00592
+        g: 3.4632
+        b: 5.772
         a: 1.0
     - _SpecColor:
         r: 0.2
