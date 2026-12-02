@@ -125,12 +125,16 @@ Material:
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1.0
     m_Colors:
-    - _BaseColor: &id001
+    - _BaseColor:
         r: 0.9999999999999999
         g: 0.9999999999999999
         b: 0.9999999999999999
         a: 1
-    - _Color: *id001
+    - _Color:
+        r: 0.9999999999999999
+        g: 0.9999999999999999
+        b: 0.9999999999999999
+        a: 1
     - _EmissionColor:
         r: 0.0
         g: 0.0

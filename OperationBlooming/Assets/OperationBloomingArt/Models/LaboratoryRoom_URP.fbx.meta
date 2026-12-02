@@ -151,14 +151,6 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Material.024
-    second:
-      fileID: 2100000
-      guid: abfc554063e85cc88dfc13be01cc3b3e
-      type: 2
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
       name: Material.025
     second:
       fileID: 2100000

@@ -20,7 +20,7 @@ namespace OperationBlooming.Diagnostics
     internal static class LaboratoryDiagnostics
     {
         private const string SceneName = "Laboratory_Art";
-        private const string BaselineRevision = "46217ddb9d1ceee0ad0b90ad7f6ced062d095dce";
+        private const string BaselineRevision = "FBX axis and material recovery v2";
         private const int ImageWidth = 1920;
         private const int ImageHeight = 1200;
         private const float BoundsTolerance = 0.035f;
@@ -28,7 +28,7 @@ namespace OperationBlooming.Diagnostics
         private static readonly CultureInfo Culture = CultureInfo.InvariantCulture;
         private static readonly string[] Furniture = { "table1_final", "table2_final", "rear_cabinet_final" };
 
-        // Expected poses/AABBs derived from revision 46217dd and the exported FBXs.
+        // Expected poses/AABBs derived from the corrected layout and imported FBX axis convention.
         // They are a comparison baseline, not measurements from Unity.
         private const string Baseline = @"LaboratoryRoom_URP|@|-0.12027,0.01118,-1.14047,0.91380,0.54828,0.67397
 LaboratoryRoom_URP|Cube|-5.12270,1.47077,3.49495,5.27730,3.51077,4.38000
@@ -41,7 +41,7 @@ ExistingBook_URP|*|-1.60000,1.09375,1.71354,-0.94000,1.38016,2.19086
 table1_final|@|0.95000,0.00000,-0.25000,1.00000,1.00000,1.00000
 table1_final|UB_table1_Part_000|-2.89185,0.98328,0.71162,2.94125,1.10000,2.49080
 table1_final|UB_table1_Part_001|-2.77940,0.29662,0.72912,2.82713,0.98698,2.44566
-table1_final|UB_table1_Part_002|-2.67537,-0.00000,0.78942,2.74105,1.11460,3.14200
+table1_final|UB_table1_Part_002|-2.67537,-0.00000,0.78942,2.74105,1.11460,2.42681
 table1_final|UB_table1_Part_003|-1.89038,0.32662,0.87658,2.17092,0.79187,1.44437
 table1_final|UB_table1_Part_004|-1.94687,0.89417,0.68544,2.22930,0.91757,1.38739
 table1_final|UB_table1_Part_005|-1.41910,0.88876,0.73840,1.61959,0.92298,1.29833
@@ -50,7 +50,7 @@ table1_final|UB_table1_Part_007|-2.22996,0.26821,0.85638,2.49616,0.36554,2.35099
 table1_final|UB_table1_Part_008|-0.13990,0.26821,1.36471,0.42724,0.30404,1.41694
 table1_final|UB_table1_Part_009|-1.70144,0.88876,0.68047,1.91383,0.92298,0.87325
 table1_final|UB_table1_Part_010|-2.86510,0.26407,0.68083,2.91355,0.92634,2.50764
-table1_final|*|-2.89185,-0.00000,0.67128,2.94125,1.11460,3.14200
+table1_final|*|-2.89185,-0.00000,0.67128,2.94125,1.11460,2.51719
 table2_final|@|0.65000,0.00000,-1.61000,1.00000,1.00000,1.00000
 table2_final|UB_table2_Part_000|-2.53803,0.00000,-4.11942,2.01411,1.64484,-2.70271
 table2_final|UB_table2_Part_001|-1.85163,1.09734,-4.11949,-1.80442,1.72261,-3.86511
@@ -106,27 +106,27 @@ note_02_final|@|0.65000,0.00000,-1.61000,1.00000,1.00000,1.00000
 note_02_final|*|-0.91206,1.10040,-3.55500,-0.74794,1.12920,-3.36500
 note_03_final|@|0.95000,0.00000,-0.25000,1.00000,1.00000,1.00000
 note_03_final|*|0.96053,0.55615,1.21000,1.13947,0.58470,1.39000
-note_04_final|@|-1.88000,-0.17862,-0.43000,1.00000,1.00000,1.00000
-note_04_final|*|-4.02471,0.99565,2.58000,-3.85529,1.02410,2.76000
+note_04_final|@|-1.88000,0.00000,-0.43000,1.00000,1.00000,1.00000
+note_04_final|*|-4.02471,1.17427,2.58000,-3.85529,1.20272,2.76000
 test_tube_rack_final|@|0.95000,0.00000,-0.25000,1.00000,1.00000,1.00000
 test_tube_rack_final|*|1.56000,1.10040,2.01377,2.14000,1.43181,2.14623
 square_flask|@|0.54000,1.10040,-3.69000,1.00000,1.00000,1.00000
 square_flask|*|0.44163,1.10040,-3.78837,0.63837,1.41040,-3.59163
 flasks_set_2|@|-0.14000,1.10040,-3.69000,1.00000,1.00000,1.00000
 flasks_set_2|*|-0.56194,1.10040,-3.78591,0.28194,1.39040,-3.59409
-rear_cabinet_final|@|-1.88000,-0.17862,-0.43000,1.00000,1.00000,1.00000
-rear_cabinet_final|UB_rear_cabinet_Part_000|-4.90943,-0.00000,2.30025,-3.68943,2.80025,3.00800
-rear_cabinet_final|UB_rear_cabinet_Part_001|-4.89593,0.97725,2.36600,-3.70293,2.76625,2.98000
-rear_cabinet_final|UB_rear_cabinet_Part_002|-4.90943,0.03800,2.36000,-3.68943,2.83525,3.00800
-rear_cabinet_final|UB_rear_cabinet_Part_003|-4.86943,0.04800,2.36300,-3.72943,0.95725,2.38500
-rear_cabinet_final|UB_rear_cabinet_Part_004|-4.81420,1.01773,2.44039,-4.51756,2.40508,2.74514
-rear_cabinet_final|UB_rear_cabinet_Part_005|-4.81943,0.99625,2.41500,-4.71702,1.24453,2.76177
-rear_cabinet_final|UB_rear_cabinet_Part_006|-4.81943,0.99625,2.41500,-4.59661,2.41833,2.76177
-rear_cabinet_final|UB_rear_cabinet_Part_007|-4.69902,1.55625,2.41500,-4.51233,2.40453,2.76177
-rear_cabinet_final|UB_rear_cabinet_Part_008|-4.89876,0.97400,2.32800,-3.70011,2.76525,2.37125
-rear_cabinet_final|*|-4.90943,-0.00000,2.30025,-3.68943,2.83525,3.00800
-NeonFloorReflection|@|0.00000,0.00000,0.00000,1.00000,1.00000,1.00000
-NeonFloorReflection|*|-6.00000,0.00180,-6.00000,6.00000,0.00180,4.38000";
+rear_cabinet_final|@|-1.88000,0.00000,-0.43000,1.00000,1.00000,1.00000
+rear_cabinet_final|UB_rear_cabinet_Part_000|-4.90943,-0.00000,2.30025,-3.68943,2.97887,3.00800
+rear_cabinet_final|UB_rear_cabinet_Part_001|-4.89593,1.15587,2.36600,-3.70293,2.94487,2.98000
+rear_cabinet_final|UB_rear_cabinet_Part_002|-4.90943,0.21662,2.36000,-3.68943,3.01387,3.00800
+rear_cabinet_final|UB_rear_cabinet_Part_003|-4.86943,0.22662,2.36300,-3.72943,1.13587,2.38500
+rear_cabinet_final|UB_rear_cabinet_Part_004|-4.81420,1.19635,2.44039,-4.51756,2.58370,2.74514
+rear_cabinet_final|UB_rear_cabinet_Part_005|-4.81943,1.17487,2.41500,-4.71702,1.42315,2.76177
+rear_cabinet_final|UB_rear_cabinet_Part_006|-4.81943,1.17487,2.41500,-4.59661,2.59696,2.76177
+rear_cabinet_final|UB_rear_cabinet_Part_007|-4.69902,1.73487,2.41500,-4.51233,2.58315,2.76177
+rear_cabinet_final|UB_rear_cabinet_Part_008|-4.89876,1.15263,2.32800,-3.70011,2.94387,2.37125
+rear_cabinet_final|*|-4.90943,-0.00000,2.30025,-3.68943,3.01387,3.00800
+NeonFloorReflection|@|0.00000,0.00400,0.00000,1.00000,1.00000,1.00000
+NeonFloorReflection|*|-6.00000,0.00580,-6.00000,6.00000,0.00580,4.38000";
 
         [MenuItem("Tools/Operation Blooming/Diagnose Laboratory and Capture Overview")]
         private static void RunOverview()
@@ -278,8 +278,8 @@ NeonFloorReflection|*|-6.00000,0.00180,-6.00000,6.00000,0.00180,4.38000";
                     var scale = new Vector3(pose[3], pose[4], pose[5]);
                     if ((root.transform.position - p).magnitude > 0.01f ||
                         (root.transform.lossyScale - scale).magnitude > 0.01f ||
-                        Quaternion.Angle(root.transform.rotation, Quaternion.identity) > 0.5f)
-                        report.AppendLine($"  CHECK root pose expected worldPosition={V(p)}, worldScale={V(scale)}, worldRotation=identity");
+                        Quaternion.Angle(root.transform.rotation, Quaternion.Euler(0, 180, 0)) > 0.5f)
+                        report.AppendLine($"  CHECK root pose expected worldPosition={V(p)}, worldScale={V(scale)}, worldRotation=180° about Y");
                 }
                 CompareBounds(expected, key + "|*", model.VisibleBounds, report);
                 foreach (Transform child in root.GetComponentsInChildren<Transform>(true))
@@ -354,6 +354,8 @@ NeonFloorReflection|*|-6.00000,0.00180,-6.00000,6.00000,0.00180,4.38000";
                 if (!shader || !shader.isSupported || shader.name.Contains("InternalErrorShader"))
                     report.AppendLine("  CHECK missing, unsupported or error shader.");
                 report.AppendLine("  keywords: " + string.Join(", ", m.shaderKeywords));
+                if (m.HasProperty("_BaseColor") && m.GetColor("_BaseColor").a <= .001f)
+                    report.AppendLine("  CHECK Unity read zero Base Color alpha. Verify the material import and serialized color.");
                 foreach (string k in new[] { "_BaseColor", "_Color", "_EmissionColor", "_SpecColor" })
                     if (m.HasProperty(k)) report.AppendLine($"  {k}={C(m.GetColor(k))}");
                 foreach (string k in new[] { "_Metallic", "_Smoothness", "_Surface", "_Blend", "_SrcBlend", "_DstBlend", "_Cull", "_ZWrite",
@@ -393,6 +395,8 @@ NeonFloorReflection|*|-6.00000,0.00180,-6.00000,6.00000,0.00180,4.38000";
             report.AppendLine($"Reflection: {RenderSettings.defaultReflectionMode} | intensity={N(RenderSettings.reflectionIntensity)}" +
                 $" texture={(reflection ? reflection.name + " " + AssetDatabase.GetAssetPath(reflection) : "(none)")}" +
                 $" skybox={(RenderSettings.skybox ? RenderSettings.skybox.name : "(none)")} fog={RenderSettings.fog}");
+            if (reflection)
+                report.AppendLine($"  Reflection texture: {reflection.dimension}, {reflection.width}x{reflection.height}, {reflection.graphicsFormat}");
             foreach (GameObject root in scene.GetRootGameObjects())
             {
                 foreach (Light light in root.GetComponentsInChildren<Light>(true))
@@ -409,6 +413,9 @@ NeonFloorReflection|*|-6.00000,0.00180,-6.00000,6.00000,0.00180,4.38000";
                         $" global={volume.isGlobal} weight={N(volume.weight)} priority={N(volume.priority)}" +
                         $" profile={(profile ? AssetDatabase.GetAssetPath(profile) : "(none)")} instantiated={volume.HasInstantiatedProfile()}");
                     if (!profile) continue;
+                    report.AppendLine($"  Profile components: {profile.components.Count}, loaded: {profile.components.Count(c => c)}");
+                    if (volume.name == "Laboratory Bloom" && !profile.components.Any(c => c is Bloom))
+                        report.AppendLine("  CHECK assigned profile did not load a Bloom component.");
                     foreach (VolumeComponent c in profile.components)
                     {
                         if (!c) continue;
@@ -599,21 +606,38 @@ NeonFloorReflection|*|-6.00000,0.00180,-6.00000,6.00000,0.00180,4.38000";
                 if (flags > 80) report.AppendLine($"  Additional flagged components: {flags - 80}.");
             }
 
-            foreach (Model model in participants.Where(m => !Furniture.Contains(m.Key)))
+            WritePropSupport(participants, floorY, report);
+        }
+
+        private static void WritePropSupport(Model[] participants, float floorY, StringBuilder report)
+        {
+            report.AppendLine("Support rays near base (furniture MeshColliders only, Edit Mode):");
+            Model[] furniture = participants.Where(m => Furniture.Contains(m.Key)).ToArray();
+            Collider[] colliders = furniture.SelectMany(m => m.Root.GetComponentsInChildren<MeshCollider>(true))
+                .Where(c => c.enabled && c.gameObject.activeInHierarchy && !c.isTrigger).Cast<Collider>().ToArray();
+            foreach (Model prop in participants.Where(m => m.Key == "ExistingBook_URP" || m.Key == "BasicFlask" ||
+                m.Key == "microscope_final" || m.Key == "test_tube_rack_final" || m.Key == "square_flask" ||
+                m.Key == "flasks_final" || m.Key == "flasks_set_2" || m.Key.StartsWith("note_", StringComparison.Ordinal)))
             {
-                Bounds v = model.VisibleBounds.Value;
-                float highest = floorY;
-                foreach (Model target in models.Where(m => Furniture.Contains(m.Key) || m.Key == "pot_final"))
-                {
-                    foreach (Renderer platform in target.Renderers.Where(IsVisible))
+                Bounds bounds = prop.VisibleBounds.Value;
+                float highest = float.NegativeInfinity;
+                string surface = "";
+                for (int x = -1; x <= 1; x++)
+                    for (int z = -1; z <= 1; z++)
                     {
-                        Bounds other = platform.bounds;
-                        if (other.max.y > v.min.y + .045f || !OverlapsXZ(other, v)) continue;
-                        highest = Mathf.Max(highest, other.max.y);
+                        Vector3 point = new Vector3(bounds.center.x + x * bounds.extents.x * .66f,
+                            bounds.min.y + .035f, bounds.center.z + z * bounds.extents.z * .66f);
+                        foreach (Collider collider in colliders)
+                        {
+                            if (!collider.Raycast(new Ray(point, Vector3.down), out RaycastHit hit, .105f) ||
+                                hit.normal.y < .5f || hit.point.y <= highest) continue;
+                            highest = hit.point.y;
+                            surface = Hierarchy(collider.transform);
+                        }
                     }
-                }
-                if (v.min.y - highest > .14f)
-                    report.AppendLine($"CHECK possible unsupported root {model.Key}: bottom={N(v.min.y)}, best overlapping support AABB top={N(highest)}.");
+                report.AppendLine(float.IsNegativeInfinity(highest)
+                    ? $"  CHECK no nearby tabletop/shelf collider hit for {prop.Root.name}, base={N(bounds.min.y - floorY)} m above floor"
+                    : $"  {prop.Root.name}: {surface}, Y={N(highest)} m, AABB base gap={N(bounds.min.y - highest)} m");
             }
         }
 
@@ -765,7 +789,6 @@ NeonFloorReflection|*|-6.00000,0.00180,-6.00000,6.00000,0.00180,4.38000";
                 cam.cameraType = CameraType.Game;
                 cam.scene = scene;
                 cam.overrideSceneCullingMask = EditorSceneManager.GetSceneCullingMask(scene);
-                cam.stereoTargetEye = StereoTargetEyeMask.None;
                 cam.targetTexture = null;
                 cam.rect = new Rect(0, 0, 1, 1);
                 cam.usePhysicalProperties = false;
@@ -923,9 +946,6 @@ NeonFloorReflection|*|-6.00000,0.00180,-6.00000,6.00000,0.00180,4.38000";
             result.Encapsulate(b);
             return result;
         }
-
-        private static bool OverlapsXZ(Bounds a, Bounds b)
-            => a.min.x <= b.max.x && b.min.x <= a.max.x && a.min.z <= b.max.z && b.min.z <= a.max.z;
 
         private static float BoxDistance(Bounds a, Bounds b)
         {
