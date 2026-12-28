@@ -19,6 +19,46 @@ internal static class FinalApprovedLabReviewCapture
 
         string output = Path.Combine(Application.dataPath, "..", "FinalLabCaptures");
         Directory.CreateDirectory(output);
+        using (var report = new StreamWriter(Path.Combine(output, "ImportCheck.txt")))
+        {
+            var active = SceneManager.GetActiveScene();
+            report.WriteLine($"{active.name}, Unity {Application.unityVersion}, {QualitySettings.names[QualitySettings.GetQualityLevel()]}");
+            int anchors = 0, checkers = 0, missing = 0;
+            foreach (GameObject root in active.GetRootGameObjects())
+            {
+                if (!root.activeInHierarchy) continue;
+                bool first = true;
+                Bounds bounds = default;
+                foreach (Transform child in root.GetComponentsInChildren<Transform>(true))
+                {
+                    if (child.name == "Monitor_03_Timer_Anchor") anchors++;
+                    if (child.GetComponent<LiquidMixingChecker>() && child.gameObject.activeInHierarchy) checkers++;
+                    if (GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(child.gameObject) > 0) {
+                        report.WriteLine($"MISSING SCRIPT {root.name}/{child.name}");
+                        missing++;
+                    }
+                    var mesh = child.GetComponent<MeshFilter>();
+                    if (mesh && !mesh.sharedMesh) { report.WriteLine($"MISSING MESH {child.name}"); missing++; }
+                    var renderer = child.GetComponent<Renderer>();
+                    if (!renderer || !renderer.enabled || !child.gameObject.activeInHierarchy) continue;
+                    if (first) { bounds = renderer.bounds; first = false; }
+                    else bounds.Encapsulate(renderer.bounds);
+                    foreach (var m in renderer.sharedMaterials)
+                    {
+                        if (!m || !m.shader || !m.shader.isSupported) {
+                            report.WriteLine($"MISSING MATERIAL OR SHADER {root.name}/{child.name}");
+                            missing++;
+                        } else if (m.HasProperty("_BaseColor")) {
+                            var map = m.HasProperty("_BaseMap") ? m.GetTexture("_BaseMap") : null;
+                            report.WriteLine($"  {child.name}: {m.name}, {m.GetColor("_BaseColor")}, texture={(map ? map.name : "-")}, emission={m.IsKeywordEnabled("_EMISSION")}");
+                        }
+                    }
+                }
+                report.WriteLine($"ROOT {root.name} position={root.transform.position:F4} bounds={bounds.min:F4} .. {bounds.max:F4}");
+            }
+            report.WriteLine($"Timer anchors={anchors}, active recipe checkers={checkers}, missing={missing}");
+            if (anchors != 1 || checkers != 1 || missing != 0) Debug.LogWarning("Check FinalLabCaptures/ImportCheck.txt");
+        }
         var holder = new GameObject("Temporary approval camera") { hideFlags = HideFlags.HideAndDontSave };
         Camera camera = holder.AddComponent<Camera>();
         camera.CopyFrom(source);
@@ -36,7 +76,7 @@ internal static class FinalApprovedLabReviewCapture
         var pixels = new Texture2D(rt.width, rt.height, TextureFormat.RGB24, false);
         try
         {
-            WriteView("00_Overview", new Vector3(-.2f, 2.45f, -5.32f), new Vector3(0, 1.45f, 1.7f), 76f);
+            WriteView("00_Overview", new Vector3(.02f, 2.52f, -4.76f), new Vector3(0, 1.45f, 1.7f), 76f);
             WriteView("05_Dome", new Vector3(3.83f,1.6f,.25f),new Vector3(4.05f,1.12f,2.06f),72f);
             WriteView("01_Main_Table", new Vector3(-.25f, 1.60f, -1.34f), new Vector3(.03f, 1.46f, 2.15f), 55f);
             WriteView("02_Front_Table", new Vector3(.96f, 1.60f, -1.68f), new Vector3(.55f, 1.14f, -3.36f), 52f);
