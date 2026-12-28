@@ -218,6 +218,12 @@ OperationBlooming/Assets/FinalArt/ReviewFloorGlow.fbx
 OperationBlooming/Assets/FinalArt/ReviewFloorGlow.fbx.meta
 OperationBlooming/Assets/FinalArt/ReviewFloorGlow.mat
 OperationBlooming/Assets/FinalArt/ReviewFloorGlow.mat.meta
+OperationBlooming/Assets/FinalArt/ReviewHint03.fbx
+OperationBlooming/Assets/FinalArt/ReviewHint03.fbx.meta
+OperationBlooming/Assets/FinalArt/ReviewHintCool.mat
+OperationBlooming/Assets/FinalArt/ReviewHintCool.mat.meta
+OperationBlooming/Assets/FinalArt/ReviewMonitorArray.fbx
+OperationBlooming/Assets/FinalArt/ReviewMonitorArray.fbx.meta
 OperationBlooming/Assets/FinalArt/textures.meta
 OperationBlooming/Assets/FinalArt/textures/Door_Access_Display.png
 OperationBlooming/Assets/FinalArt/textures/Door_Access_Display.png.meta
